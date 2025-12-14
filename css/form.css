@@ -1,0 +1,53 @@
+input[type=text],
+input[type=tel],
+input[type=email],
+.form-control {
+    border: 0;
+    color: #333333 !important;
+    border: 0px #b49868 solid;
+    border-radius: 6px;
+    font-size: 15px;
+    height: 40px;
+    margin: 6px 0px;
+    padding: 30px 20px;
+    background-color: #ffffff;
+}
+
+button[type=submit] {
+    background: #35d06b;
+    color: #ffffff;
+    border: 0;
+    font-size: 22px;
+    padding: 15px 40px;
+    text-transform: uppercase;
+    border-radius: 50px;
+    font-weight: 800;
+    cursor: pointer;
+    margin-top: 3px;
+    -webkit-transition: all .2s;
+    -moz-transition: all .2s;
+    transition: all .2s
+}
+
+button[type=submit]:hover,
+button[type=submit]:focus {
+    background: #ffffff;
+    color: #35d06b;
+    cursor: pointer;
+}
+
+a::-webkit-input-placeholder {
+    color: #b49868 !important;
+}
+
+:-moz-placeholder {
+    color: #b49868 !important;
+}
+
+::-moz-placeholder {
+    color: #b49868 !important;
+}
+
+:-ms-input-placeholder {
+    color: #b49868 !important;
+}

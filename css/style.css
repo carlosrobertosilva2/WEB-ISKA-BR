@@ -1,0 +1,384 @@
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+font,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td {
+    /*border: 1px #ff0000 solid;*/
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizelegibility;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+hr {
+    max-width: 50px;
+    border-width: 3px;
+    border-color: #31c2ad
+}
+
+hr.light {
+    border-color: #fff
+}
+
+a {
+    color: #ffffff;
+    -webkit-transition: all .2s;
+    -moz-transition: all .2s;
+    transition: all .2s
+}
+
+a:hover {
+    color: #fffff;
+    text-decoration: none;
+}
+
+h1, .h1, .divdest {
+    font-size: 5.5rem;
+    line-height: 5.4rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-family: 'Montserrat', sans-serif !important;
+}
+
+h2, .h2 {
+    font-size: 3.2rem;
+    line-height: 3.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-family: 'Montserrat', sans-serif !important;
+}
+
+h3, .h3 {
+    font-size: 1.7rem;
+    line-height: 2.0rem;
+    font-weight: bold;
+    color: #2f2e34;
+    letter-spacing: 2px;
+}
+
+h4, h5, h6, .h4, .h5, .h6 {
+    font-size: 1.2rem;
+    line-height: 40px;
+    font-weight: 400;
+    color: #2f2e34;
+    letter-spacing: 2px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin-top: 10px !important;
+    margin-bottom: 10px !important;
+}
+
+p {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 100;
+    letter-spacing: 1px;
+    font-family: 'Source Sans Pro', sans-serif !important;
+}
+
+ul,
+ol {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+ol,
+ul,
+li {
+    list-style: none;
+}
+
+/* //////////////////////////////////////////////////////////////////////////////////////////// */
+
+.fraseconceito {
+    padding: 7% 5% !important;
+}
+
+.fraselegend {
+    padding: 5% 5% 0% 5% !important;
+}
+
+.txtdisp {
+    font-size: 13px !important;
+}
+
+.redesocial {
+    font-size: 22px;
+    color: #333;
+    border-radius: 100px;
+    width: 52px;
+    height: 52px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    background-color: #fff;
+    margin: 0px;
+}
+
+.redesocial a {
+    color: #1b1e25;
+}
+
+.redesocial a:hover {
+    color: #595959;
+}
+
+.redesocial i {
+    padding-top: 15px;
+}
+
+.telefone {
+    font-size: 44px;
+    color: #fff;
+}
+
+.telefone:hover  {
+    font-size: 44px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.email {
+    font-size: 22px;
+    color: #ffffff;
+}
+
+.email:hover {
+    font-size: 22px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.btnsaibabg1 {
+    font-size: 18px;
+    color: #333;
+    border-radius: 50px;
+    padding: 15px 40px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    background-color: #fff;
+    -webkit-transition: all .2s;
+    -moz-transition: all .2s;
+    transition: all .2s
+}
+
+.btnsaibabg2 {
+    font-size: 18px;
+    color: #fff;
+    border-radius: 50px;
+    padding: 15px 40px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    background-color: #333;
+    -webkit-transition: all .2s;
+    -moz-transition: all .2s;
+    transition: all .2s
+}
+
+.btnsaibabg1:hover {
+    background-color: #fff;
+    color: #333;
+}
+
+.btnsaibabg2:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+.navfooter li {
+    padding: 8px 0px;
+    font-size: 18px !important;
+}
+
+.mylist li {
+    padding: 0px 0px 0px 10px;
+    font-size: 1.4rem;
+    line-height: 2rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    border-left: 3px #e4315c solid;
+}
+
+.mylistb li {
+    padding: 19px 0px 0px 10px;
+    font-size: 1.4rem;
+    line-height: 2rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.endereco p {
+    font-size: 18px !important;
+    line-height: 19px;
+}
+
+.endbg {
+    background-color: #1b1e25;
+}
+
+.bgazul {
+    background-color: rgba(7, 21, 100, 0.6);
+}
+
+.bgcinza {
+    background-color: #ebecf3;
+}
+
+.bgdarktrans {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.bgwhitetrans {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+.textosix {
+    color: #1b1e25;
+    line-height: 40px;
+    font-weight: 100 !important;
+}
+
+.titulosix {
+    color: #e4315c;
+}
+
+.icocomovendemos {
+    color: #e4315c;
+    margin-right: 18px;
+}
+
+.linecomovendemos {
+    border-bottom: 1px #cccccc solid;
+}
+
+.numcomovendemos {
+    color: #e4315c;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.whats {
+    color: #333;
+    border-radius: 100px;
+    font-weight: bold;
+	text-align:center;
+    letter-spacing: 1px;
+    background-color: #35d06b;
+    margin: 0px;
+    cursor: pointer;
+    position: fixed;
+    right: 17px;
+    bottom: 24px;
+}
+
+.whats i {
+    padding: 10px 4px;
+    color: #ffffff;
+    font-weight: 100 !important;
+    font-size: 35px;
+}
+
+.icomaisliber1 {
+    font-size: 38px;
+    color: #333333;
+}
+
+.icomaisliber2 {
+    font-size: 44px;
+    color: #ff0;
+}
+
+.icomaisliber3 {
+    font-size: 30px;
+    color: #e4315c;
+    font-weight: 100;
+    padding: 18px;
+    border-radius: 100px;
+    background-color: #ffffff;
+}
+
+.padicomaisliber {
+    padding: 10px 40px;
+}
+
+.legendavendamais {
+    color: #ffffff;
+    background-color: #e4315c;
+    padding: 5px 15px;
+    width: auto !important;
+}
+
+.invalid-feedback {
+    padding: 5px 10px !important;
+}
+
+.cortitulodestk {
+    color:#eb325f;
+}
+
+.cortitulodestk2 {
+    color:#0cbe93;
+}
+
+.bgrosa {
+    background-color: #eb325f;
+}
